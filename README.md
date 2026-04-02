@@ -169,4 +169,4 @@ This tool is for educational purposes and authorized security testing only. Scan
 
 ---
 
-Made with ❤️ by [Your Name/Org]
+Made with ❤️ by Rakesh Raushan
